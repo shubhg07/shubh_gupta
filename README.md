@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/shubhg07/SHUBH_DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/shubhg07/SHUBH_DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/shubhg07/SHUBH_DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/shubhg07/SHUBH_DSA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/shubhg07/SHUBH_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhg07/SHUBH_DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/shubhg07/SHUBH_DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0074-search-a-2d-matrix) |
 | [0733-flood-fill](https://github.com/shubhg07/SHUBH_DSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/shubhg07/SHUBH_DSA/tree/master/0994-rotting-oranges) |
 ## Simulation
 |  |
 | ------- |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/shubhg07/SHUBH_DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/shubhg07/SHUBH_DSA/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shubhg07/SHUBH_DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0994-rotting-oranges](https://github.com/shubhg07/SHUBH_DSA/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
