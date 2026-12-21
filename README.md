@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/shubhg07/SHUBH_DSA/tree/master/0216-combination-sum-iii) |
 | [0410-split-array-largest-sum](https://github.com/shubhg07/SHUBH_DSA/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shubhg07/SHUBH_DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0542-01-matrix) |
 | [0724-find-pivot-index](https://github.com/shubhg07/SHUBH_DSA/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/shubhg07/SHUBH_DSA/tree/master/0733-flood-fill) |
 | [0875-koko-eating-bananas](https://github.com/shubhg07/SHUBH_DSA/tree/master/0875-koko-eating-bananas) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/shubhg07/SHUBH_DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0074-search-a-2d-matrix) |
+| [0542-01-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/shubhg07/SHUBH_DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/shubhg07/SHUBH_DSA/tree/master/0994-rotting-oranges) |
 ## Simulation
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/shubhg07/SHUBH_DSA/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0542-01-matrix) |
 ## Greedy
 |  |
 | ------- |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/shubhg07/SHUBH_DSA/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/shubhg07/SHUBH_DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shubhg07/SHUBH_DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0542-01-matrix](https://github.com/shubhg07/SHUBH_DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/shubhg07/SHUBH_DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/shubhg07/SHUBH_DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/shubhg07/SHUBH_DSA/tree/master/0733-flood-fill) |
